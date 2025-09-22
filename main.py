@@ -1,13 +1,17 @@
-from math import sqrt
 
 #### Fonction secondaire
 
 
 def isprime(p):
 
-    # votre code ici
+    p = int(input("Entrez un nombre"))
+    premier = True
+    for d in range(2,p):
+        if p%d == 0:
+            premier = False
+            break
+    print(premier)
 
-    pass
 
 #### Fonction principale
 
